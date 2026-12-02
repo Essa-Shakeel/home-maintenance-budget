@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Replacement timeline for roof, furnace, AC, water heater, windows, appliances, paint and flooring",
+    "Editable lifespans, costs and current ages for each part",
+    "Replacement costs inflated to the year they fall due, over 20 years",
+    "Yearly and monthly set-aside as a sinking fund",
+    "Set-aside compared with the 1% and 2% of home value rules"
+  ],
+  "how": "Each part is replaced every `lifespan` years, the first time in `lifespan - age` years. Future cost is `cost x (1 + inflation)^year`. The yearly set-aside is `sum(cost / lifespan)` in today's dollars, and the monthly amount is that divided by 12.",
+  "topics": ["home-maintenance", "sinking-fund", "home-ownership", "budgeting", "personal-finance"]
+}

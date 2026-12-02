@@ -1,0 +1,14 @@
+{
+  "name": "home-maintenance-budget",
+  "version": "1.0.0",
+  "description": "A 20-year replacement timeline for roof, furnace and more, plus the monthly amount to set aside.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/home-maintenance-budget/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}
